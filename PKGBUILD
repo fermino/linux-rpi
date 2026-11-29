@@ -66,6 +66,9 @@ prepare() {
 
     scripts/config --enable CONFIG_KSM
 
+    # ntsync, for wine/proton
+    scripts/config --module CONFIG_NTSYNC
+
     # kexec, only supported if using TF-A providing PSCI support
     scripts/config --enable CONFIG_KEXEC_FILE
 
