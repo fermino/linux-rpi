@@ -5,9 +5,9 @@
 
 pkgbase=linux-rpi
 pkgname=(linux-rpi linux-rpi-headers)
-_commit=85ff281d538021559342e0593dc68c4a8c83d6ac
+_commit=5dbeae9b75e164c5a5a7f29072b3c2fd1a8cebd6
 _srcname="linux-$_commit"
-pkgver=7.3.9
+pkgver=7.3.10
 pkgrel=1
 pkgdesc='Linux (Raspberry Pi fork)'
 arch=(aarch64)
@@ -22,7 +22,7 @@ makedepends=(
 )
 options=(!debug !strip)
 source=("https://github.com/raspberrypi/linux/archive/$_commit.tar.gz")
-sha256sums=('f838bf72dd11cf51b58b0b48657744020a71a6e460fcccb2041c9c1c2339acf7')
+sha256sums=('e92b5d5297e8422ff7d5b754bd442bda5417302a84a596ea9da6ddb8dc6b1924')
 
 # Used throughout the build, to avoid repeating
 export ARCH=arm64

@@ -1,6 +1,6 @@
 pkgbase = linux-rpi
 	pkgdesc = Linux (Raspberry Pi fork)
-	pkgver = 7.3.9
+	pkgver = 7.3.10
 	pkgrel = 1
 	url = https://www.raspberrypi.com/
 	arch = aarch64
@@ -12,8 +12,8 @@ pkgbase = linux-rpi
 	makedepends = zstd
 	options = !debug
 	options = !strip
-	source = https://github.com/raspberrypi/linux/archive/85ff281d538021559342e0593dc68c4a8c83d6ac.tar.gz
-	sha256sums = f838bf72dd11cf51b58b0b48657744020a71a6e460fcccb2041c9c1c2339acf7
+	source = https://github.com/raspberrypi/linux/archive/5dbeae9b75e164c5a5a7f29072b3c2fd1a8cebd6.tar.gz
+	sha256sums = e92b5d5297e8422ff7d5b754bd442bda5417302a84a596ea9da6ddb8dc6b1924
 
 pkgname = linux-rpi
 	depends = coreutils
